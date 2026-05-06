@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.sqlite3
+
+# Django
+staticfiles/
+media/
+
+# Node
+node_modules/
+dist/
+
+# Go
+availability_service/availability_service
+*.exe
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Tests / coverage
+.coverage
+htmlcov/
+coverage/
